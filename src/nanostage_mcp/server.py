@@ -15,13 +15,13 @@ from .verify import check_image, diff_images
 MAX_CHARS = 24000
 
 server = MCPServer(
-    name="blender",
+    name="nanostage",
     title="Blender Sci-Viz",
     version="0.4.0",
     instructions=(
         "只做 Blender 侧的事：跨尺度几何装配、材质、Cycles 渲染。结构分析请用 pymol 插件。"
         "1 Blender unit = 1 nm。所有渲染走无头 `blender -b`，不弹窗口。"
-        "优先用 bl_from_manifest 消费 pymol-mcp 导出的 scene_manifest.json。"
+        "优先用 bl_from_manifest 消费 molspec-mcp 导出的 scene_manifest.json。"
         "MN 4.5.11 仅用于 cartoon；表面一律使用 PyMOL 导出的 SES .obj。"
         "出图后必看 selfcheck.ok；ok=false 要如实回报。"
     ),
@@ -91,7 +91,7 @@ def bl_render(out: str, blend_file: str | None = None, preset: str = "nature",
 
 # ------------------------------------------------------------------ 跨插件协同
 
-@server.tool(description="读取 pymol-mcp 导出的 scene_manifest.json（v1.0）：MN 卡通 + CPK 杂原子配体 + PyMOL SES .obj + 3D 作用力虚线")
+@server.tool(description="读取 molspec-mcp 导出的 scene_manifest.json（v1.0）：MN 卡通 + CPK 杂原子配体 + PyMOL SES .obj + 3D 作用力虚线")
 def bl_from_manifest(manifest_json: str, out_blend: str, render_png: str | None = None,
                      preset: str = "preview_gpu", show_interactions: bool = True,
                      show_pocket_surface: bool = True, focus: str = "ligand",

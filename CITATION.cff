@@ -1,13 +1,13 @@
 cff-version: 1.2.0
-message: "If you use blender-mcp in your scientific renders or presentations, please cite it as below."
-title: "blender-mcp: Headless Cycles Scientific 3D Visualization MCP Server"
+message: "If you use nanostage-mcp in your scientific renders or presentations, please cite it as below."
+title: "nanostage-mcp: Headless Cycles Scientific 3D Visualization MCP Server"
 type: software
 authors:
   - name: "WannaC77"
 version: "0.4.0"
 date-released: "2026-12-30"
 license: MIT
-repository-code: "https://github.com/WannaC77/blender-mcp"
+repository-code: "https://github.com/WannaC77/nanostage-mcp"
 keywords:
   - blender
   - cycles

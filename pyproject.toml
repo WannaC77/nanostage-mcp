@@ -1,5 +1,5 @@
 [project]
-name = "blender-mcp"
+name = "nanostage-mcp"
 version = "0.4.0"
 description = "Headless Cycles Blender MCP server for turning molecular and nanocarrier concepts into studio-lit, physically grounded 3D figures."
 readme = "README.md"
@@ -19,16 +19,16 @@ classifiers = [
 dependencies = ["mcp>=2.0", "pillow>=10"]
 
 [project.urls]
-Homepage = "https://github.com/WannaC77/blender-mcp"
-Repository = "https://github.com/WannaC77/blender-mcp"
-Issues = "https://github.com/WannaC77/blender-mcp/issues"
+Homepage = "https://github.com/WannaC77/nanostage-mcp"
+Repository = "https://github.com/WannaC77/nanostage-mcp"
+Issues = "https://github.com/WannaC77/nanostage-mcp/issues"
 
 [project.scripts]
-blender-mcp = "blender_mcp.server:main"
+nanostage-mcp = "nanostage_mcp.server:main"
 
 [build-system]
 requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [tool.hatch.build.targets.wheel]
-packages = ["src/blender_mcp"]
+packages = ["src/nanostage_mcp"]

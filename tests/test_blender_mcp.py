@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""CI-safe tests for blender-mcp (pure-Python/Pillow always run; live Blender tests skip cleanly if absent)."""
+"""CI-safe tests for nanostage-mcp (pure-Python/Pillow always run; live Blender tests skip cleanly if absent)."""
 from __future__ import annotations
 
 import tempfile
@@ -8,7 +8,7 @@ from pathlib import Path
 
 from PIL import Image, ImageDraw
 
-from blender_mcp import paths, presets, runner, scenes
+from nanostage_mcp import paths, presets, runner, scenes
 
 
 class TestCoreOffline(unittest.TestCase):
@@ -36,7 +36,7 @@ class TestCoreOffline(unittest.TestCase):
 @unittest.skipUnless(paths.blender_exe(), "Blender executable unavailable")
 class TestBlenderIntegration(unittest.TestCase):
     def test_alpha_material_blender_4x_compatible(self):
-        from blender_mcp.studio import _STUDIO
+        from nanostage_mcp.studio import _STUDIO
 
         r = runner.run(_STUDIO + '\nm = _mat("a", (0.5, 0.7, 0.9), alpha=0.25)\n_MV["ok"] = True\n')
         self.assertTrue(r["ok"], r["result"].get("error"))

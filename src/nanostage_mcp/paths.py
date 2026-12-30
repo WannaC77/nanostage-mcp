@@ -1,4 +1,4 @@
-"""Cross-platform environment discovery for blender-mcp."""
+"""Cross-platform environment discovery for nanostage-mcp."""
 from __future__ import annotations
 
 import os
@@ -33,8 +33,8 @@ def blender_exe() -> str | None:
 
 
 def workdir() -> Path:
-    env = os.environ.get("BLENDER_MCP_WORKDIR")
-    p = Path(env).expanduser() if env else Path.home() / "blender-mcp-out"
+    env = os.environ.get("NANOSTAGE_MCP_WORKDIR")
+    p = Path(env).expanduser() if env else Path.home() / "nanostage-mcp-out"
     p.mkdir(parents=True, exist_ok=True)
     return p
 

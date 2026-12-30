@@ -1,10 +1,10 @@
-# blender-mcp
+# nanostage-mcp
 
 ![python](https://img.shields.io/badge/python-3.11%2B-blue)
 ![blender](https://img.shields.io/badge/blender-4.2--4.5%20LTS-orange)
 ![license](https://img.shields.io/badge/license-MIT-green)
 ![tools](https://img.shields.io/badge/tools-15-purple)
-[![CI](https://github.com/WannaC77/blender-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/WannaC77/blender-mcp/actions/workflows/ci.yml)
+[![CI](https://github.com/WannaC77/nanostage-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/WannaC77/nanostage-mcp/actions/workflows/ci.yml)
 
 **Turn molecular mechanisms and nanocarrier concepts into studio-lit Cycles 3D scenes — headless, reproducible, and physically grounded.**
 
@@ -12,17 +12,23 @@
 
 ---
 
+## Why the Name `NanoStage`?
+
+**NanoStage = Nanoscale Stage** — think of it as a *studio soundstage built for the nanometer scale*. While **[MolSpec](https://github.com/WannaC77/molspec-mcp)** (*Molecular Specification*) verifies and locks down exact molecular facts, `NanoStage` takes those specs — together with liposomes, PEGylated stealth vesicles, and micelles — onto a physically lit Blender Cycles stage to turn scientific concepts into unmistakable journal figures and cover art.
+
+> **Spec first (`MolSpec`), then Stage (`NanoStage`).**
+
 ## Philosophy: Turning Ideas Into Unmistakable Visuals
 
-`blender-mcp` is designed for **communicating research ideas clearly through accurate, publication-grade 3D modeling and rendering** — not for claiming *de novo* molecular simulations or replacing wet-lab characterization.
+`nanostage-mcp` is designed for **communicating research ideas clearly through accurate, publication-grade 3D modeling and rendering** — not for claiming *de novo* molecular simulations or replacing wet-lab characterization.
 
 It complements structural viewers like PyMOL by handling what they cannot easily render: **liposome & micelle cutaways, PEGylated stealth vesicles, collision-free drug packing, Molecular Nodes cartoons, and physically lit Cycles hero figures**.
 
 ```
-scene_manifest.json (from pymol-mcp or custom script)
+scene_manifest.json (from molspec-mcp or custom script)
     │
     ▼
-blender-mcp (1 Blender unit = 1 nm)
+nanostage-mcp (1 Blender unit = 1 nm)
   ├── studio.py       ── 3-point Sun rig, Light Path background separation, Blender 4.2–4.5 alpha materials
   ├── mn_bridge.py    ── Molecular Nodes 4.5.11 cartoon (blocks defective MN surface)
   ├── pdb_geom.py     ── Repaired PDB fallback (per-residue altloc, MODEL 1, HELIX/SHEET, CONECT, icodes)
@@ -54,8 +60,8 @@ blender-mcp (1 Blender unit = 1 nm)
 ## Installation
 
 ```bash
-git clone https://github.com/WannaC77/blender-mcp.git
-cd blender-mcp
+git clone https://github.com/WannaC77/nanostage-mcp.git
+cd nanostage-mcp
 python -m venv .venv
 .venv/Scripts/python.exe -m pip install -e .    # Linux/macOS: .venv/bin/python
 ```
@@ -69,13 +75,13 @@ Install **Blender 4.2–4.5 LTS** separately. *(Optional for best protein cartoo
 ```json
 {
   "mcpServers": {
-    "blender": {
-      "command": "/path/to/blender-mcp/.venv/Scripts/python",
-      "args": ["-m", "blender_mcp.server"],
+    "nanostage": {
+      "command": "/path/to/nanostage-mcp/.venv/Scripts/python",
+      "args": ["-m", "nanostage_mcp.server"],
       "env": {
         "PYTHONIOENCODING": "utf-8",
         "BLENDER_EXE": "/path/to/blender",
-        "BLENDER_MCP_WORKDIR": "/path/to/output_renders"
+        "NANOSTAGE_MCP_WORKDIR": "/path/to/output_renders"
       }
     }
   }
@@ -111,7 +117,7 @@ Install **Blender 4.2–4.5 LTS** separately. *(Optional for best protein cartoo
 
 ## Companion Repository
 
-For headless structural analysis, exact interaction checks, CJK annotations, SAR grids, and `scene_manifest.json` export, see **[pymol-mcp](https://github.com/WannaC77/pymol-mcp)**.
+For headless structural analysis, exact interaction checks, CJK annotations, SAR grids, and `scene_manifest.json` export, see **[molspec-mcp](https://github.com/WannaC77/molspec-mcp)**.
 
 ## License
 

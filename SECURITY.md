@@ -1,6 +1,6 @@
 # Security Policy
 
-`blender-mcp` is a **local stdio MCP server** intended to run under the user's own OS account.
+`nanostage-mcp` is a **local stdio MCP server** intended to run under the user's own OS account.
 
 ## Important Security Notes
 
@@ -9,4 +9,4 @@
 
 ## Reporting Issues
 
-Please open a private security advisory on GitHub (<https://github.com/WannaC77/blender-mcp/security/advisories>).
+Please open a private security advisory on GitHub (<https://github.com/WannaC77/nanostage-mcp/security/advisories>).

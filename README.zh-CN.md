@@ -1,4 +1,4 @@
-# blender-mcp（中文说明）
+# nanostage-mcp（中文说明）
 
 ![python](https://img.shields.io/badge/python-3.11%2B-blue)
 ![blender](https://img.shields.io/badge/blender-4.2--4.5%20LTS-orange)
@@ -11,15 +11,22 @@
 
 ---
 
+## 为什么叫 `NanoStage`？
+
+**NanoStage = Nanoscale Stage（纳米级影棚舞台）**。  
+就像电影工业与高端产品设计中的专业摄影棚一样，它专为 **1 Blender unit = 1 nm** 的纳米尺度打造。姊妹包 **[MolSpec](https://github.com/WannaC77/molspec-mcp)**（分子规范书）负责把分子结构事实与相互作用核验准确；`NanoStage` 则把这份规范连同脂质体、PEG 化隐形脂质体、胶束等跨尺度载体搬上 **Blender Cycles 物理光影舞台**，把科学构想转化为立体、清晰、零差错的论文主图与封面图。
+
+> **先核规范（`MolSpec`），再上舞台（`NanoStage`）。**（工具前缀保留 `bl_*`，直觉对应 Blender Cycles 后端。）
+
 ## 核心定位：做“思想的 3D 翻译器”，而不是重型仿真器
 
 本工具专注做好一件事：**让科研人员脑中的机制与制剂构想，零差错、高质感地落地成论文主图、封面图、PPT 与科普配图**。  
 它补足了 PyMOL 不擅长的跨尺度领域：**双层脂质体 / PEG 化隐形脂质体 / 胶束剖面、腔内防碰撞药物装填、Molecular Nodes 丝滑卡通以及 Cycles 物理光影渲染**。
 
-## 与 `pymol-mcp` 的分工
+## 与 `molspec-mcp` 的分工
 
-- **`pymol-mcp`**：精确结构审计、相互作用定量表、中文标注机制图、SAR 对照图、导出世界坐标 SES `.obj` 与 `scene_manifest.json`。
-- **`blender-mcp`（本仓库）**：一键消费 `scene_manifest.json`（`bl_from_manifest`），并独立提供跨尺度纳米载体建模与 Cycles 出版级渲染。
+- **`molspec-mcp`**：精确结构审计、相互作用定量表、中文标注机制图、SAR 对照图、导出世界坐标 SES `.obj` 与 `scene_manifest.json`。
+- **`nanostage-mcp`（本仓库）**：一键消费 `scene_manifest.json`（`bl_from_manifest`），并独立提供跨尺度纳米载体建模与 Cycles 出版级渲染。
 
 两套开源包**零代码耦合、独立 `.venv`、各自可单独使用**。
 
@@ -32,8 +39,8 @@
 ## 快速安装
 
 ```bash
-git clone https://github.com/WannaC77/blender-mcp.git
-cd blender-mcp
+git clone https://github.com/WannaC77/nanostage-mcp.git
+cd nanostage-mcp
 python -m venv .venv
 .venv/Scripts/python.exe -m pip install -e .
 ```

@@ -3,7 +3,7 @@
 ## 1. Liposome Cutaway (Atomic Detail, Collision-Free Drug Packing)
 
 ```python
-from blender_mcp import scenes
+from nanostage_mcp import scenes
 
 scenes.lipid(
     out_blend="./out/liposome.blend",
@@ -18,10 +18,10 @@ scenes.lipid(
 )
 ```
 
-## 2. Render from a `pymol-mcp` `scene_manifest.json`
+## 2. Render from a `molspec-mcp` `scene_manifest.json`
 
 ```python
-from blender_mcp import scenes
+from nanostage_mcp import scenes
 
 scenes.from_manifest(
     manifest_json="./out_manifest/scene_manifest.json",

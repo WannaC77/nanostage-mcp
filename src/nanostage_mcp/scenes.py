@@ -65,7 +65,7 @@ def from_manifest(manifest_json: str, out_blend: str, render_png: str | None = N
                   show_pocket_surface: bool = True, focus: str = "ligand",
                   ortho_scale: float | None = None, cam_dir=(0.9, -1.0, 0.45),
                   dash_radius: float = 0.014, use_mn: bool = True) -> dict:
-    """消费 `pymol-mcp` 产出的 `scene_manifest.json`（v1.0），一键装配跨插件 Cycles 场景。"""
+    """消费 `molspec-mcp` 产出的 `scene_manifest.json`（v1.0），一键装配跨插件 Cycles 场景。"""
     mp = Path(manifest_json)
     mf = json.loads(mp.read_text(encoding="utf-8"))
     rec_pdb = mf["receptor"]["pdb_path"]
