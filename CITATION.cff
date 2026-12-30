@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use blender-mcp in your scientific renders or presentations, please cite it as below."
+title: "blender-mcp: Headless Cycles Scientific 3D Visualization MCP Server"
+type: software
+authors:
+  - name: "WannaC77"
+version: "0.4.0"
+date-released: "2026-12-30"
+license: MIT
+repository-code: "https://github.com/WannaC77/blender-mcp"
+keywords:
+  - blender
+  - cycles
+  - mcp
+  - scientific-visualization
+  - molecular-nodes
+  - nanocarrier
+  - liposome

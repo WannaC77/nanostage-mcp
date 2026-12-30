@@ -1,0 +1,34 @@
+[project]
+name = "blender-mcp"
+version = "0.4.0"
+description = "Headless Cycles Blender MCP server for turning molecular and nanocarrier concepts into studio-lit, physically grounded 3D figures."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "WannaC77" }]
+keywords = ["blender", "cycles", "mcp", "scientific-visualization", "molecular-nodes", "liposome", "3d"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Scientific/Engineering :: Visualization",
+]
+dependencies = ["mcp>=2.0", "pillow>=10"]
+
+[project.urls]
+Homepage = "https://github.com/WannaC77/blender-mcp"
+Repository = "https://github.com/WannaC77/blender-mcp"
+Issues = "https://github.com/WannaC77/blender-mcp/issues"
+
+[project.scripts]
+blender-mcp = "blender_mcp.server:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/blender_mcp"]
